@@ -1,0 +1,41 @@
+{
+  "name": "MELTY BLOOD Actress Again Current Code - Reconstruction",
+  "short_name": "MBAACC Offline",
+  "description": "Download-once offline browser reconstruction of Melty Blood Actress Again Current Code.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#07080f",
+  "theme_color": "#ff315b",
+  "categories": ["games"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Launch Game",
+      "short_name": "Play",
+      "url": "/game/",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

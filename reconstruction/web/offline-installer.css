@@ -1,0 +1,253 @@
+:root {
+  color-scheme: dark;
+  --bg: #05060c;
+  --panel: #111525;
+  --panel-2: #171d32;
+  --line: #2b3555;
+  --ink: #eef2ff;
+  --muted: #99a5c7;
+  --accent: #ff315b;
+  --accent-2: #48c9ff;
+  --good: #62e69c;
+  --warn: #ffd166;
+  --bad: #ff6b7d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+  background:
+    radial-gradient(circle at 15% 5%, rgba(255, 49, 91, 0.14), transparent 32rem),
+    radial-gradient(circle at 85% 18%, rgba(72, 201, 255, 0.12), transparent 30rem),
+    linear-gradient(160deg, #05060c, #0a0d19 45%, #05060b);
+  color: var(--ink);
+  font-family: "DejaVu Sans Condensed", "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.installer-shell {
+  width: min(1040px, 100%);
+  display: grid;
+  gap: 14px;
+}
+
+.installer-header {
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(23, 29, 50, 0.95), rgba(11, 14, 26, 0.95));
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+}
+
+.installer-header h1 {
+  margin: 0;
+  font-size: clamp(1.2rem, 2.4vw, 1.8rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.installer-header h1 span {
+  color: var(--accent);
+}
+
+.installer-header p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.card {
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(13, 17, 31, 0.92);
+}
+
+.card h2 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.summary-item {
+  padding: 10px 12px;
+  border: 1px solid #2d385c;
+  border-radius: 9px;
+  background: var(--panel-2);
+}
+
+.summary-item dt {
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.summary-item dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-family: "DejaVu Sans Mono", Consolas, monospace;
+  font-size: 0.86rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+button,
+.button-link {
+  appearance: none;
+  border: 1px solid #3d4b77;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #1e2744, #12182c);
+  color: var(--ink);
+  padding: 9px 14px;
+  font: inherit;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button:hover,
+button:focus-visible,
+.button-link:hover,
+.button-link:focus-visible {
+  border-color: var(--accent-2);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(72, 201, 255, 0.16);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.48;
+}
+
+button.primary,
+.button-link.primary {
+  border-color: rgba(255, 49, 91, 0.75);
+  background: linear-gradient(180deg, #8a1f3d, #59132a);
+}
+
+.progress-track {
+  width: 100%;
+  height: 12px;
+  margin-top: 10px;
+  border: 1px solid #334064;
+  border-radius: 999px;
+  background: #0a0d19;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  transition: width 0.15s ease;
+}
+
+.status-line {
+  margin-top: 8px;
+  min-height: 1.3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.status-line[data-tone="good"] {
+  color: var(--good);
+}
+
+.status-line[data-tone="warn"] {
+  color: var(--warn);
+}
+
+.status-line[data-tone="bad"] {
+  color: var(--bad);
+}
+
+.update-banner {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid rgba(255, 209, 102, 0.55);
+  border-radius: 9px;
+  background: rgba(255, 209, 102, 0.08);
+  color: var(--warn);
+}
+
+.update-banner.visible {
+  display: flex;
+}
+
+.diagnostics {
+  max-height: 360px;
+  margin: 0;
+  padding: 12px;
+  overflow: auto;
+  border: 1px solid #2d385c;
+  border-radius: 8px;
+  background: #060812;
+  color: #bfd0ff;
+  font: 0.78rem/1.5 "DejaVu Sans Mono", Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.mt-12 {
+  margin-top: 12px;
+}
+
+.button-link[aria-disabled="true"] {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+@media (max-width: 680px) {
+  body {
+    padding: 12px 8px;
+  }
+  .actions {
+    align-items: stretch;
+  }
+  button,
+  .button-link {
+    flex: 1 1 180px;
+  }
+}

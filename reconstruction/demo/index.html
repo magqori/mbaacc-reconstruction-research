@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MBAACC Reconstruction Viewer</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <h1>MBAACC Reconstruction Viewer</h1>
+    <p>Manifest-driven stage, character, HA6/PAT animation, palette, and audio viewer.
+      Loads pre-extracted files by default and can switch to HTTP Range reads from
+      the original <code>.p</code> archives without downloading whole archives.</p>
+  </header>
+
+  <main>
+    <section class="viewer-shell">
+      <div class="viewer-stage-panel">
+        <canvas id="viewerCanvas" width="640" height="480"></canvas>
+        <pre id="viewerStatus">Loading asset manifest and character/stage indexes...</pre>
+      </div>
+
+      <div class="viewer-controls">
+        <fieldset>
+          <legend>Source and stage</legend>
+          <label>Data source
+            <select id="sourceMode">
+              <option value="pre-extracted">Pre-extracted fast path</option>
+              <option value="range">HTTP Range from .p archives</option>
+            </select>
+          </label>
+          <label>Stage
+            <select id="stageSelect">
+              <option value="">Loading stages...</option>
+            </select>
+          </label>
+          <div id="stageLayers" class="layer-list"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Character and animation</legend>
+          <label>Character
+            <select id="characterSelect">
+              <option value="">Loading characters...</option>
+            </select>
+          </label>
+          <label>HA6 file
+            <select id="ha6Select" disabled>
+              <option value="">Select a character first</option>
+            </select>
+          </label>
+          <label>Animation
+            <select id="animationSelect" disabled>
+              <option value="">Select an HA6 file first</option>
+            </select>
+          </label>
+          <label>Palette
+            <select id="paletteSelect" disabled>
+              <option value="-1">CG default</option>
+            </select>
+          </label>
+          <div class="button-row">
+            <button id="prevFrameButton" type="button" disabled>Prev</button>
+            <button id="playButton" type="button" disabled>Pause</button>
+            <button id="nextFrameButton" type="button" disabled>Next</button>
+            <label class="inline-check"><input id="loopCheck" type="checkbox" checked> Loop</label>
+          </div>
+          <label>Frame <span id="frameReadout">0 / 0</span>
+            <input id="frameScrubber" type="range" min="0" max="0" step="1" value="0" disabled>
+          </label>
+          <label>Playback rate <span id="speedReadout">1.00x</span>
+            <input id="speedInput" type="range" min="0.25" max="4" step="0.25" value="1">
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Audio and timeline</legend>
+          <label>BGM
+            <select id="bgmSelect">
+              <option value="">Loading BGM list...</option>
+            </select>
+          </label>
+          <div class="button-row">
+            <button id="playBgmButton" type="button">Play BGM</button>
+            <button id="stopBgmButton" type="button">Stop</button>
+          </div>
+          <label>Volume <span id="volumeReadout">75%</span>
+            <input id="volumeInput" type="range" min="0" max="1" step="0.05" value="0.75">
+          </label>
+          <label>SE cue
+            <select id="seSelect">
+              <option value="">Loading SE lists...</option>
+            </select>
+          </label>
+          <div class="button-row">
+            <button id="playSeButton" type="button">Play SE</button>
+          </div>
+          <canvas id="audioTimelineCanvas" width="640" height="86"></canvas>
+          <pre id="audioStatus">No audio loaded.</pre>
+        </fieldset>
+      </div>
+    </section>
+
+    <section class="inspector-shell">
+      <h2>Local File Inspector</h2>
+      <p>Inspect a local <code>.p</code>, <code>.dds</code>, <code>.bmp</code>, <code>.pal</code>,
+        <code>.cg</code>, bgmake <code>.dat</code>, <code>.png</code>, <code>.lst</code>,
+        <code>.ha6</code>, <code>.pat</code>, <code>.wav</code>, <code>.ogg</code>, or text file.</p>
+      <div class="controls">
+        <label for="fileInput">Open asset</label>
+        <input id="fileInput" type="file">
+        <label for="entrySelect">Archive entry</label>
+        <select id="entrySelect" disabled>
+          <option value="">Select a .p archive first</option>
+        </select>
+      </div>
+      <pre id="fileStatus">Choose a file to begin.</pre>
+      <div id="preview" class="preview"></div>
+    </section>
+  </main>
+
+  <script type="module" src="./demo.js"></script>
+</body>
+</html>

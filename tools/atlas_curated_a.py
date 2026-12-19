@@ -1,0 +1,28 @@
+"""Curated MBAA.exe function roles, addresses 0x0040xxxx-0x0044xxxx."""
+
+CURATED_A = [
+    ("00401110", "Startup: initialize runtime and open System/_AAPlayData.dat", "StartupAndRuntime", "Medium", "CreateFileA .\\\\System\\\\_AAPlayData.dat after runtime initialization calls.", "src/game-records.ts", "tests/game-shell.test.mjs"),
+    ("0040c260", "INI: initialize IniFile object and section list", "ConfigAndIni", "High", "String Dxtools/IniFile.cpp; allocates section list and initializes IniFile fields.", "src/game-content.ts", "tests/game-shell.test.mjs"),
+    ("0040c440", "INI: find section record by name", "ConfigAndIni", "High", "Compares section-name buffers inside IniFile records and returns a matching record.", "src/game-content.ts", "tests/game-shell.test.mjs"),
+    ("0040c670", "INI: read key/value line inside a section", "ConfigAndIni", "High", "Calls section lookup, scans CR/LF lines, and returns key/value text.", "src/game-content.ts", "tests/game-shell.test.mjs"),
+    ("0040c7a0", "INI: parse an INI file into section records", "ConfigAndIni", "High", "String Dxtools/IniFile.cpp; scans '[' headers and allocates 0x24-byte records.", "src/game-content.ts", "tests/game-shell.test.mjs"),
+    ("004189c0", "Story/roster: build CharaNo roster from INI System/CharaNo_%03d records", "StorySystem", "High", "Literals System and CharaNo_%03d; creates an INI object, parses the file via FUN_0040c7a0, reads FUN_0040c670 values, allocates 0x84-byte roster records, and maintains the roster container via FUN_004188e0/FUN_00418950.", "src/story.ts", "tests/game-shell.test.mjs"),
+    ("00418e40", "Story: load and select an arcade fight-table row", "StorySystem", "High", "Builds ./story/battle/<char>_table.txt or Ex_table.txt, reads row count, indexes a row.", "src/story.ts", "tests/game-shell.test.mjs"),
+    ("0041c330", "Audio: load character SeList and bind battle voice WAV cues", "Audio", "High", "Literals _SeList.txt, [SeList], ./data/, ./se/battle_se/; parses cue numbers and resolves WAVs.", "src/audio.ts", "tests/runtime.test.mjs"),
+    ("0041ccb0", "Story: compose story/arcade script filename with Ex and stage suffixes", "StorySystem", "High", "Literals ./story/battle/, %02d, Ex, _%d, .txt; formats a story script pathname.", "src/story.ts", "tests/game-shell.test.mjs"),
+    ("004253c0", "Battle HUD shader: implement TecMagicCircuitDraw gauge effect", "Shaders", "High", "Shader literals TecMagicCircuitDraw, fValue, fColor, fWidth; dispatches render helpers.", "src/game-shell.ts", "tests/game-shell.test.mjs"),
+    ("00429320", "Main/versus menu: build menu state for MENU_VERSUS", "MainMenuAndTitle", "Medium", "Direct literal MENU_VERSUS and menu-row builder calls.", "src/game-content.ts", "tests/game-shell.test.mjs"),
+    ("004294e0", "Main/versus menu: initialize versus menu rows", "MainMenuAndTitle", "Medium", "Direct literal MENU_VERSUS and menu-row builder calls.", "src/game-content.ts", "tests/game-shell.test.mjs"),
+    ("0042c820", "Network UI: load Information/NetVSSelect.ini menu text", "Network", "High", "Direct literal .\\\\Information\\\\NetVSSelect.ini followed by INI reader calls.", "src/game-shell.ts", "tests/game-shell.test.mjs"),
+    ("00433c30", "Ending/story: load ending background and shared story window art", "StorySystem", "Medium", "Literals ./grp/ending/ed_bg/ed_chaBG03_00 and ./story/window/st_win00.", "src/game-shell.ts", "tests/game-shell.test.mjs"),
+    ("00433f00", "Ending: load ending background group ed_chaBG03_00", "StorySystem", "Medium", "Direct literal ./grp/ending/ed_bg/ed_chaBG03_00.", "src/game-shell.ts", "tests/game-shell.test.mjs"),
+    ("00435f70", "Ending: prepare ending background ed_chaBG03_00", "StorySystem", "Medium", "Direct literal ./grp/ending/ed_bg/ed_chaBG03_00.", "src/game-shell.ts", "tests/game-shell.test.mjs"),
+    ("00436230", "Ending: load ending background ed_chaBG20c_00", "StorySystem", "Medium", "Direct literal ./grp/ending/ed_bg/ed_chaBG20c_00.", "src/game-shell.ts", "tests/game-shell.test.mjs"),
+    ("00438530", "Title: load title_mainlogo%02d artwork", "MainMenuAndTitle", "High", "Direct literal ./grp/title_AA/title_mainlogo%02d and texture loader calls.", "src/game-shell.ts", "tests/game-shell.test.mjs"),
+    ("0043ca90", "Replay UI: initialize replay screen and background/icon assets", "Replay", "High", "Literals ReplayFilerLayer.cpp, ./grp/replay/rep_BG, ./grp/replay/rep_icon00; starts replay UI state.", "src/game-records.ts", "tests/game-shell.test.mjs"),
+    ("0043ecb0", "Replay UI: load replay metadata and display battle summary", "Replay", "High", "Literals Different replay file version, %d WIN BATTLE, INFINITY, ReplayFilerLayer.cpp.", "src/game-records.ts", "tests/game-shell.test.mjs"),
+    ("0043f710", "Replay UI: load replay character portrait assets", "Replay", "High", "Literals rip_cha%01dP_%02d, ./grp/replay/rep_cha/, ./grp/replay/rep_cha_s/.", "src/game-records.ts", "tests/game-shell.test.mjs"),
+    ("00446820", "Replay: open MBAAReplayFile handle and stream state", "Replay", "High", "Direct literal MBAAReplayFile; CreateFileA plus async file-read setup.", "src/game-records.ts", "tests/game-shell.test.mjs"),
+    ("0044ccc0", "Pause: load PauseInfo.ini and build pause menu", "PauseAndHUD", "High", "Literals PauseInfo.ini, PAUSE MENU, CONTINUE, COMMAND LIST, VIEW SCREEN, RESET ROUND, NEXT ROUND.", "src/game-shell.ts", "tests/game-shell.test.mjs"),
+    ("0044e0d0", "Command list: load CommandCfg.ini, command text, and command-name art", "CommandList", "High", "Literals CommandCfg.ini, com_txt/, com_cname/, %s_cl_%s_%0d.txt, sys_com00..03.", "src/game-content.ts", "tests/game-shell.test.mjs"),
+]

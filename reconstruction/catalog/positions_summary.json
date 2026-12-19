@@ -1,0 +1,84 @@
+{
+  "format": "mbaacc-positions-index-v1",
+  "coordinate_systems": {
+    "native-render-640x480": {
+      "width": 640,
+      "height": 480,
+      "origin": "top-left",
+      "evidence": "0x280 x 0x1e0 in native render calls"
+    },
+    "native-window-pixels": {
+      "width": 800,
+      "height": 600,
+      "origin": "top-left",
+      "evidence": "System/_App.ini ScreenW/ScreenH"
+    },
+    "browser-800x600": {
+      "width": 800,
+      "height": 600,
+      "origin": "top-left",
+      "evidence": "reconstruction/game/game.js WIDTH/HEIGHT"
+    },
+    "screenshot-pixels": {
+      "width": "varies",
+      "height": "varies",
+      "origin": "top-left",
+      "evidence": "RealNativeScreenshots PNG IHDR; Windows frame included"
+    }
+  },
+  "summary": {
+    "total": 324,
+    "by_source_kind": {
+      "browser-shell": 265,
+      "native-config": 1,
+      "native-decomp": 29,
+      "native-screenshot-metadata": 29
+    },
+    "by_coordinate_space": {
+      "browser-800x600": 265,
+      "native-render-640x480": 29,
+      "native-window-pixels": 1,
+      "screenshot-pixels": 29
+    },
+    "by_screen": {
+      "arcadeRoute": 18,
+      "battle": 24,
+      "characterSelect": 51,
+      "colorSelect": 7,
+      "commandList": 12,
+      "credits": 3,
+      "global": 7,
+      "keyConfig": 27,
+      "mainMenu": 19,
+      "nativeRendering": 17,
+      "network": 1,
+      "options": 24,
+      "overlay": 2,
+      "pause": 4,
+      "ranking": 6,
+      "replaySelect": 1,
+      "result": 8,
+      "stageSelect": 27,
+      "story": 7,
+      "styleSelect": 8,
+      "title": 32,
+      "trainingMenu": 4,
+      "versusMenu": 9,
+      "versusSplash": 6
+    },
+    "by_position_kind": {
+      "anchor": 19,
+      "baseline": 122,
+      "box": 127,
+      "full_frame": 11,
+      "grid": 13,
+      "scale": 1,
+      "screenshot": 29,
+      "transform": 1,
+      "viewport": 1
+    },
+    "browser_entries": 265,
+    "native_entries": 59,
+    "screenshot_entries": 29
+  }
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff315b">
+  <title>MBAACC Offline Installer</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="./offline-installer.css">
+</head>
+<body>
+  <main class="installer-shell">
+    <header class="installer-header">
+      <h1>MELTY BLOOD <span>Offline Installer</span></h1>
+      <p>Install the immutable release chunks once into browser storage. After installation, the app shell and game data run locally with no Worker network requests.</p>
+    </header>
+
+    <div id="updateBanner" class="update-banner" role="status">
+      <span id="updateBannerText">A new app shell update is ready.</span>
+      <button id="updateButton" type="button">Reload to update</button>
+    </div>
+
+    <section class="card" aria-labelledby="bundleHeading">
+      <h2 id="bundleHeading">Release Bundle</h2>
+      <div id="bundleSummary" class="summary-grid">
+        <dl class="summary-item"><dt>Status</dt><dd id="bundleStatus">Loading install-manifest.json...</dd></dl>
+      </div>
+      <div class="actions mt-12">
+        <button id="installButton" class="primary" type="button" disabled>Install to browser storage</button>
+        <button id="installFolderButton" type="button" disabled>Install to chosen folder...</button>
+        <button id="importFolderButton" type="button" disabled>Import backup folder...</button>
+        <button id="importFileButton" type="button" disabled>Import backup file...</button>
+        <button id="exportFolderButton" type="button" disabled>Export backup folder...</button>
+        <button id="repairButton" type="button" disabled>Repair installation</button>
+        <button id="diagnosticsButton" type="button">Run diagnostics</button>
+        <a id="launchLink" class="button-link primary" href="./game/" aria-disabled="true">Launch Game</a>
+      </div>
+      <input id="bundleFileInput" class="hidden" type="file" accept=".bin,.bundle,.mbaaccbundle,application/octet-stream">
+      <div class="progress-track" aria-hidden="true"><div id="progressFill" class="progress-fill"></div></div>
+      <div id="statusLine" class="status-line" role="status">Checking existing installation...</div>
+    </section>
+
+    <section class="card" aria-labelledby="storageHeading">
+      <h2 id="storageHeading">Storage Policy</h2>
+      <p class="muted">The installer verifies every 8 MiB chunk with SHA-256 before committing it, resumes interrupted downloads without refetching verified chunks, and keeps the previous verified bundle until a new install completes. OPFS is preferred. If OPFS is unavailable or the origin quota is too small, choose a user-owned folder through the File System Access API. Small bundles can fall back to IndexedDB or Cache Storage; session-only mode is refused unless the bundle is small and explicitly allowed.</p>
+      <p id="storageFacts" class="muted">Storage estimate has not been read yet.</p>
+    </section>
+
+    <section class="card" aria-labelledby="diagnosticsHeading">
+      <h2 id="diagnosticsHeading">Diagnostics</h2>
+      <p class="muted">Errors are written to the browser console with stage, code, details, and stack. The latest structured snapshot appears here.</p>
+      <pre id="diagnosticsOutput" class="diagnostics">{}</pre>
+    </section>
+  </main>
+  <script type="module" src="./offline-installer.js"></script>
+</body>
+</html>

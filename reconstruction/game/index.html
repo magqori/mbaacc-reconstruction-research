@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>MELTY BLOOD Actress Again Current Code - Reconstruction</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="./game.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="stage-frame">
+      <canvas id="gameCanvas" width="800" height="600" tabindex="0" aria-label="MELTY BLOOD Actress Again Current Code"></canvas>
+      <video id="openingMovie" class="opening-movie" muted playsinline preload="auto" src="./mbaa_op.webm"></video>
+      <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-logo">MELTY BLOOD</div>
+        <div id="loadingText">NOW LOADING</div>
+      </div>
+      <div id="toast" class="toast" aria-live="polite"></div>
+    </section>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

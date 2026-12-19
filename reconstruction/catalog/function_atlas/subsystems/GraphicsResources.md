@@ -1,0 +1,15 @@
+# Function Atlas: GraphicsResources
+
+9 functions. Each row links the label to the exact split pseudocode.
+
+| Address | Label | Confidence | Method | Calls in/out | Evidence |
+|---|---|---|---|---:|---|
+| `00414f10` | [Graphics resource management routine (matched string_literal '..\..\Dxtools\GrpManager.cpp') [00414f10]](../functions/00414f10_FUN_00414f10.c) | High | content_evidence | 1/3 | Direct string_literal '..\..\Dxtools\GrpManager.cpp' matched rule 'grpmanager.cpp'; procedural; 3 internal targets, 2 imported APIs. |
+| `00416880` | [Graphics resource management routine (matched string_literal '..\..\Dxtools\GrpManager.cpp') [00416880]](../functions/00416880_FUN_00416880.c) | High | content_evidence | 4/4 | Direct string_literal '..\..\Dxtools\GrpManager.cpp' matched rule 'grpmanager.cpp'; loop+float; 4 internal targets, 1 imported APIs. |
+| `0041cfa0` | [Graphics resource management routine (matched string_literal '.\grp\system\') [0041cfa0]](../functions/0041cfa0_FUN_0041cfa0.c) | High | content_evidence | 1/14 | Direct string_literal '.\grp\system\' matched rule 'grp\'; loop+high-fanout; 14 internal targets, 6 imported APIs. |
+| `0041e0c0` | [Graphics resource management routine (matched string_literal '.\grp\FontEx00') [0041e0c0]](../functions/0041e0c0_FUN_0041e0c0.c) | High | content_evidence | 1/17 | Direct string_literal '.\grp\FontEx00' matched rule 'grp\'; high-fanout; 17 internal targets, 0 imported APIs. |
+| `00432460` | [Graphics resource management routine (matched string_literal '.\grp\option\') [00432460]](../functions/00432460_FUN_00432460.c) | High | content_evidence | 1/9 | Direct string_literal '.\grp\option\' matched rule 'grp\'; procedural; 9 internal targets, 3 imported APIs. |
+| `004356a0` | [Graphics resource management routine (matched string_literal '.\grp\_test\sm_04') [004356a0]](../functions/004356a0_FUN_004356a0.c) | High | content_evidence | 0/18 | Direct string_literal '.\grp\_test\sm_04' matched rule 'grp\'; loop+float+high-fanout; 18 internal targets, 4 imported APIs. |
+| `00453170` | [Graphics resource management routine (matched data_symbol '.\grp\system\EFF00 \| .\grp\system\EFF01 \| .\grp\system\EF21') [00453170]](../functions/00453170_FUN_00453170.c) | High | content_evidence | 1/9 | Direct data_symbol '.\grp\system\EFF00 \| .\grp\system\EFF01 \| .\grp\system\EF21' matched rule 'grp\'; loop; 9 internal targets, 2 imported APIs. |
+| `00453260` | [Graphics resource management routine (matched data_symbol '.\grp\system\EFF00 \| .\grp\system\EFF01 \| .\grp\system\EF21') [00453260]](../functions/00453260_FUN_00453260.c) | High | content_evidence | 1/8 | Direct data_symbol '.\grp\system\EFF00 \| .\grp\system\EFF01 \| .\grp\system\EF21' matched rule 'grp\'; loop; 8 internal targets, 1 imported APIs. |
+| `004a8280` | [Graphics resource management routine (matched string_literal '.\grp\system\P07Nam00') [004a8280]](../functions/004a8280_FUN_004a8280.c) | High | content_evidence | 1/5 | Direct string_literal '.\grp\system\P07Nam00' matched rule 'grp\'; loop; 5 internal targets, 2 imported APIs. |

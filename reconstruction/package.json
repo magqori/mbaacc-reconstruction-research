@@ -1,0 +1,22 @@
+{
+  "name": "mbaacc-reconstruction",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser-safe TypeScript/JavaScript reconstruction of MBAACC archive and asset formats.",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:offline": "node scripts/build-offline-bundle.mjs --profile starter",
+    "build:offline:full": "node scripts/build-offline-bundle.mjs --profile full",
+    "deploy:cloudflare": "node scripts/deploy-cloudflare.mjs --dir dist-web",
+    "deploy:cloudflare:dry-run": "node scripts/deploy-cloudflare.mjs --dir dist-web --dry-run",
+    "pretest": "node scripts/build.mjs",
+    "test": "node --test tests/binary.test.mjs tests/encoding.test.mjs tests/filepac.test.mjs tests/scripts.test.mjs tests/images.test.mjs tests/cg.test.mjs tests/bgmake.test.mjs tests/png.test.mjs tests/runtime.test.mjs tests/fight.test.mjs tests/game-shell.test.mjs tests/offline.test.mjs tests/atlas.test.mjs",
+    "verify": "node scripts/build.mjs && node scripts/verify.mjs",
+    "serve": "node scripts/serve.mjs",
+    "serve:release": "node scripts/serve.mjs --root dist-web"
+  }
+}

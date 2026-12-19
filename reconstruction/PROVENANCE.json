@@ -1,0 +1,78 @@
+{
+  "schema": "mbaacc-reconstruction-provenance-v1",
+  "files": {
+    "MBAA.exe": {
+      "size": 1404928,
+      "sha256": "6d1415ca9573100e86a779ac2f81e9bedd322664e3daeae0229a67d13720310a"
+    },
+    "MBAA-3.exe": {
+      "size": 1392640,
+      "sha256": "85bdc5a2be04c9ced7e1dd5deb2d208ac464c5336db296e5e2f18023671ab836"
+    },
+    "0000.p": {
+      "size": 495755548,
+      "sha256": "70ef13829269f845c33dc94c3d8a339d685af8c55ec35295dfc5bd6becb03fda"
+    },
+    "0001.p": {
+      "size": 98500710,
+      "sha256": "9d86df45153c46ec8c8587eb37a3099a7944345ae97f738c48ec19726c94bb8b"
+    },
+    "0002.p": {
+      "size": 943783920,
+      "sha256": "039a660823eb177f128410de9c6b0baf5e00b1e44954d744e58873e6d7f8b9f5"
+    },
+    "0003.p": {
+      "size": 145540941,
+      "sha256": "a36c8d9f3e330e9c00d95bf23554843a88531e496f7d4849a0e5a01108103fb4"
+    },
+    "0004.p": {
+      "size": 4713112,
+      "sha256": "7fca24276ccfe1190131f8bba5c6912ede49adcf2761e6cd8fa7188895fac528"
+    },
+    "0005.p": {
+      "size": 341850274,
+      "sha256": "72356a4080ad13c8504228f978d0fffd464c1002779cc4183224dbda614e0ee1"
+    },
+    "0006.p": {
+      "size": 45066,
+      "sha256": "c7d7616db3dfec7496069af53038c10f5ad233ddbb3705451aec97ad9219ee74"
+    },
+    "0007.p": {
+      "size": 63925161,
+      "sha256": "9fd28e7323ac4ecc71a274c18c807dce779d54f134d0e0926581e6f78eb8bb8e"
+    },
+    "0008.p": {
+      "size": 3012940,
+      "sha256": "e95e203e0505ca7ba68a456ed5c40bd93baa5f135b0b78e048d5d78abc283863"
+    },
+    "extracted/raw/manifest.json": {
+      "size": 5983338,
+      "sha256": "cbb145d5038907828c68876497655715b274b9af6bf91dd8fc47282ccfa3c951"
+    },
+    "extracted/raw/0002/data/_type.txt": {
+      "size": 9998,
+      "sha256": "805079843205097f0f5c67fa85a9b37fa7ee81d072125dba653987e9764ad30e"
+    },
+    "extracted/raw/0002/data/vector.txt": {
+      "size": 8627,
+      "sha256": "21e94ef4ac299fa37d647f47bf35ba31b708e7653dce71c94eb2ba930c2116f3"
+    },
+    "extracted/assets/image_index.csv": {
+      "size": 4686338,
+      "sha256": "bd11d72023f66349a5e44e1a324480faf519dfee651eb023a9c9955fa1ac6130"
+    },
+    "extracted/readable/decompiled/MBAA.exe.decompiled.c": {
+      "size": 6415808,
+      "sha256": "7005f2df9e59cedb25275f9f384bda24afd92a67708aa1dc502ac0e52808f3ba"
+    }
+  },
+  "counts": {
+    "raw_files": 11420,
+    "converted_pngs": 47727,
+    "decompiled_functions": 5448,
+    "ha6_files": 309,
+    "pat_files": 19,
+    "lst_files": 305,
+    "bgmake_files": 56
+  }
+}

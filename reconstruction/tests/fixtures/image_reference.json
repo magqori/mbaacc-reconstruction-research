@@ -1,0 +1,234 @@
+{
+  "schema": "mbaacc-image-reference-v1",
+  "dds": {
+    "DXT1": {
+      "kind": "dds",
+      "variant": "DXT1",
+      "file": "0003/grp/ending/ed_bg/ed_chaBG51d_00.dds",
+      "width": 32,
+      "height": 32,
+      "rgba_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+      "pngs": [
+        "extracted/assets/png/dds/0003/grp/ending/ed_bg/ed_chaBG51d_00.png"
+      ]
+    },
+    "DXT2": {
+      "kind": "dds",
+      "variant": "DXT2",
+      "file": "0003/grp/nextstage_AA/map_m02.dds",
+      "width": 64,
+      "height": 32,
+      "rgba_sha256": "5dc4b5aee0f593256cd738204c4f3a7a6485e949496e5f6e7d9991f84f398c97",
+      "pngs": [
+        "extracted/assets/png/dds/0003/grp/nextstage_AA/map_m02.png"
+      ]
+    },
+    "DXT3": {
+      "kind": "dds",
+      "variant": "DXT3",
+      "file": "0007/story/st_name/st_name00_96.dds",
+      "width": 128,
+      "height": 32,
+      "rgba_sha256": "085ec26656afd19a301882d0d88620118ad7167717d8c4868cae972022b4a2a0",
+      "pngs": [
+        "extracted/assets/png/dds/0007/story/st_name/st_name00_96.png"
+      ]
+    },
+    "DXT4": {
+      "kind": "dds",
+      "variant": "DXT4",
+      "file": "0003/grp/nextstage_AA/map_infoBGL.dds",
+      "width": 64,
+      "height": 8,
+      "rgba_sha256": "e13131c991bcc12bcf982b39656e279e0c6c4b992ea5b15a9223099d22820a52",
+      "pngs": [
+        "extracted/assets/png/dds/0003/grp/nextstage_AA/map_infoBGL.png"
+      ]
+    },
+    "DXT5": {
+      "kind": "dds",
+      "variant": "DXT5",
+      "file": "0003/grp/replay/rep_cha_s/rip_cha1P_s00.dds",
+      "width": 40,
+      "height": 16,
+      "rgba_sha256": "da12f6852abb445de4029ea9a257ccf326ec7827b8fa6374547f47eb117b4398",
+      "pngs": [
+        "extracted/assets/png/dds/0003/grp/replay/rep_cha_s/rip_cha1P_s00.png"
+      ]
+    },
+    "rgba32_0x00ff0000_0x0000ff00_0x000000ff_0xff000000": {
+      "kind": "dds",
+      "variant": "rgba32_0x00ff0000_0x0000ff00_0x000000ff_0xff000000",
+      "file": "0003/grp/ranking_AA/rank_line00.dds",
+      "width": 256,
+      "height": 8,
+      "rgba_sha256": "e03b0fa27d2c1e4b65a9792b844a9b476e437fb45597482452b6271c29c72a89",
+      "pngs": [
+        "extracted/assets/png/dds/0003/grp/ranking_AA/rank_line00.png"
+      ]
+    }
+  },
+  "bmp": {
+    "bpp24": {
+      "kind": "bmp",
+      "variant": "bpp24",
+      "file": "0003/grp/option/op_c/opt_nek40_100.bmp",
+      "width": 64,
+      "height": 64,
+      "rgba_sha256": "ecf1fa56fa5ab48f176711e8926263970231bea65df476f2b30434a9fdfd2b48",
+      "pngs": [
+        "extracted/assets/png/bmp/0003/grp/option/op_c/opt_nek40_100.png"
+      ]
+    },
+    "bpp32": {
+      "kind": "bmp",
+      "variant": "bpp32",
+      "file": "0003/grp/RoundCall_AA/Ko/ko_line00.bmp",
+      "width": 128,
+      "height": 8,
+      "rgba_sha256": "320bf3883c54679f5032e0e86c281042b13757ab0ebfa04567804ba2d6342a4a",
+      "pngs": [
+        "extracted/assets/png/bmp/0003/grp/RoundCall_AA/Ko/ko_line00.png"
+      ]
+    },
+    "bpp8": {
+      "kind": "bmp",
+      "variant": "bpp8",
+      "file": "0003/grp/option/op_c/opt_nek40_000.bmp",
+      "width": 64,
+      "height": 64,
+      "rgba_sha256": "25aca6ea71d636c87bfd2dbcf7e80d2a877f0b6cacf789969985b5e755de6006",
+      "pngs": [
+        "extracted/assets/png/bmp/0003/grp/option/op_c/opt_nek40_000.png"
+      ]
+    }
+  },
+  "pal": {
+    "kind": "pal",
+    "file": "0002/data/V_sion.pal",
+    "width": 256,
+    "height": 64,
+    "rgba_sha256": "1099a9b6a26bd347d0660e8d3bfcb8e1926602a3c26129f272152f7239ecc6e4",
+    "pngs": [
+      "extracted/assets/png/palettes/0002/data/V_sion.png"
+    ]
+  },
+  "cg": {
+    "0002/data/_csel/csel_nechaos.cg": {
+      "sprite_count": 15,
+      "modes": [
+        0
+      ],
+      "overall_sha256": "9454f9e7d46d037e0aff51315b8695b897badeff5eef068129a2e456efac45df",
+      "samples": [
+        {
+          "slot": 0,
+          "name": "chaos00_000",
+          "width": 32,
+          "height": 64,
+          "mode": 0,
+          "rgba_sha256": "fef4e3f268c2a58d695394a04174a0070170076f9e5aef1cb3307f1ede57a655"
+        }
+      ],
+      "kind": "cg",
+      "file": "0002/data/_csel/csel_nechaos.cg",
+      "byte_size": 48544,
+      "png_count": 15
+    },
+    "0002/data/kohaku_m.cg": {
+      "sprite_count": 961,
+      "modes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "overall_sha256": "8899735781ef87b2c44e6a4fcc52805f0d033feff84fe5a22b1168d8ed746b04",
+      "samples": [
+        {
+          "slot": 0,
+          "name": "koh00_000",
+          "width": 64,
+          "height": 128,
+          "mode": 0,
+          "rgba_sha256": "7b947cf397577acc670fbedf56c8bf0c3c9ed33b6753eb1ad3765af863df73a2"
+        },
+        {
+          "slot": 474,
+          "name": "koh42_050",
+          "width": 96,
+          "height": 128,
+          "mode": 1,
+          "rgba_sha256": "98a0eb7d828af29f67b5075c8b83c0b660dbebf5b2a7978136bc5689073f58e9"
+        },
+        {
+          "slot": 441,
+          "name": "koh42_013",
+          "width": 48,
+          "height": 64,
+          "mode": 2,
+          "rgba_sha256": "ef1c564839c6da0b285f5a3f8e12d2e8c9d804737f94ee758d241550af09d8f5"
+        },
+        {
+          "slot": 1032,
+          "name": "koh63_014",
+          "width": 48,
+          "height": 64,
+          "mode": 3,
+          "rgba_sha256": "4bd709ad7a7a6b06d13987f1c953151ce78664f097695eb4284405cef8a3c990"
+        },
+        {
+          "slot": 488,
+          "name": "koh42_064",
+          "width": 176,
+          "height": 160,
+          "mode": 4,
+          "rgba_sha256": "a5caf2786daad2b251eaf6a0e684270ab4274a7e4e3d5920257384fa7b1146c0"
+        }
+      ],
+      "kind": "cg",
+      "file": "0002/data/kohaku_m.cg",
+      "byte_size": 9708512,
+      "png_count": 961
+    }
+  },
+  "bgmake": {
+    "kind": "bgmake",
+    "file": "0000/bg/bg03.dat",
+    "size": 4255112,
+    "secondary_offset": 6880,
+    "secondary_size": 0,
+    "cg_offset": 6880,
+    "cg_size": 4231848,
+    "strings": [],
+    "string_count": 0,
+    "sprites": {
+      "sprite_count": 2,
+      "modes": [
+        1,
+        2
+      ],
+      "overall_sha256": "f1ec85cd58c425d79e02955d55e8eada97763509f55bb8f29c68bdf56bb0b8b8",
+      "samples": [
+        {
+          "slot": 0,
+          "name": "BG03_0",
+          "width": 1152,
+          "height": 912,
+          "mode": 1,
+          "rgba_sha256": "e13acf780952242da7aa36a8e817a1d3754d2b30b7db82670252f201f6c2ebb8"
+        },
+        {
+          "slot": 1,
+          "name": "�K���X�j����",
+          "width": 32,
+          "height": 32,
+          "mode": 2,
+          "rgba_sha256": "9c61ba16877facce4adc268e6ba2b565904f1a75d319b69457c332d8e8c5ef4a"
+        }
+      ]
+    },
+    "png_count": 2
+  }
+}

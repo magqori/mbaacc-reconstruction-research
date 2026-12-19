@@ -1,0 +1,290 @@
+{
+  "format": "mbaacc-function-atlas-v1",
+  "function_count": 5448,
+  "coverage": {
+    "functions": 5448,
+    "with_internal_call_graph_edges": 5236,
+    "with_literal_or_data_strings": 409,
+    "with_imported_api_calls": 2861,
+    "with_curated_role": 204,
+    "with_direct_content_match": 323,
+    "with_graph_evidence": 1092,
+    "confidence_counts": {
+      "High": 1722,
+      "Low": 3257,
+      "Medium": 467,
+      "Verified": 2
+    },
+    "label_kind_counts": {
+      "content_rule": 119,
+      "curated": 204,
+      "graph_inferred": 888,
+      "module_and_evidence": 940,
+      "module_inferred": 1834,
+      "named_symbol": 304,
+      "structure": 1159
+    },
+    "classification_method_counts": {
+      "content_evidence": 119,
+      "curated": 204,
+      "graph_evidence": 888,
+      "module_inferred": 1834,
+      "named_symbol": 304,
+      "seh_catch_block": 48,
+      "seh_unwind_block": 1054,
+      "switch_case_block": 2,
+      "thunk_stub": 55,
+      "weak_evidence": 940
+    },
+    "subsystem_counts": {
+      "Audio": 30,
+      "AudioAndFileStreaming": 28,
+      "AudioDirectSound": 41,
+      "BattlePresentation": 15,
+      "CharacterSelect": 16,
+      "CommandList": 5,
+      "ConfigAndIni": 17,
+      "ConfigPauseCommand": 180,
+      "ContinueAndGameOver": 1,
+      "DataAndVFS": 232,
+      "EffectsReplayPresentation": 118,
+      "FightConfig": 9,
+      "FightSimulation": 77,
+      "FightTrainingReplay": 359,
+      "FilePacAndVFS": 48,
+      "GameRuntimeWrappers": 24,
+      "GraphicsDirect3D": 216,
+      "GraphicsResources": 9,
+      "HA6AndPATScripting": 33,
+      "HA6Scripting": 21,
+      "ImageCutter3": 47,
+      "MSVCCRT": 390,
+      "MainMenuAndTitle": 22,
+      "MenusAndOptions": 260,
+      "Network": 48,
+      "NetworkUIAndInformation": 245,
+      "OptionsAndKeyConfig": 24,
+      "PATScripting": 18,
+      "PauseAndHUD": 6,
+      "PresentationAndBgmake": 80,
+      "Replay": 39,
+      "ResultsAndRanking": 13,
+      "SEHUnwindAndMathRuntime": 1085,
+      "Shaders": 20,
+      "StageAndBackground": 12,
+      "StageSelect": 6,
+      "StartupAndRuntime": 45,
+      "StaticRuntimeAndCodecs": 541,
+      "StoryCharacterNetwork": 543,
+      "StoryShadersGraphics": 285,
+      "StorySystem": 81,
+      "Training": 50,
+      "UICommon": 35,
+      "UIOverlaysStartup": 71,
+      "VideoPlayback": 3
+    },
+    "cluster_count": 236
+  },
+  "top_clusters": [
+    {
+      "cluster_id": "module_SEHUnwindAndMathRuntime",
+      "count": 1085
+    },
+    {
+      "cluster_id": "module_StoryCharacterNetwork",
+      "count": 543
+    },
+    {
+      "cluster_id": "module_StaticRuntimeAndCodecs",
+      "count": 541
+    },
+    {
+      "cluster_id": "module_FightTrainingReplay",
+      "count": 359
+    },
+    {
+      "cluster_id": "module_StoryShadersGraphics",
+      "count": 285
+    },
+    {
+      "cluster_id": "module_NetworkUIAndInformation",
+      "count": 245
+    },
+    {
+      "cluster_id": "module_MenusAndOptions",
+      "count": 234
+    },
+    {
+      "cluster_id": "module_DataAndVFS",
+      "count": 211
+    },
+    {
+      "cluster_id": "module_ConfigPauseCommand",
+      "count": 180
+    },
+    {
+      "cluster_id": "seed_004e0bf2_MSVCCRT",
+      "count": 178
+    },
+    {
+      "cluster_id": "module_EffectsReplayPresentation",
+      "count": 118
+    },
+    {
+      "cluster_id": "module_MSVCCRT",
+      "count": 95
+    },
+    {
+      "cluster_id": "module_GraphicsDirect3D",
+      "count": 83
+    },
+    {
+      "cluster_id": "module_PresentationAndBgmake",
+      "count": 80
+    },
+    {
+      "cluster_id": "module_UIOverlaysStartup",
+      "count": 71
+    },
+    {
+      "cluster_id": "seed_00415580_GraphicsDirect3D",
+      "count": 70
+    },
+    {
+      "cluster_id": "seed_004e0177_MSVCCRT",
+      "count": 63
+    },
+    {
+      "cluster_id": "module_AudioDirectSound",
+      "count": 41
+    },
+    {
+      "cluster_id": "seed_00470fc0_FightSimulation",
+      "count": 37
+    },
+    {
+      "cluster_id": "module_HA6AndPATScripting",
+      "count": 33
+    },
+    {
+      "cluster_id": "module_AudioAndFileStreaming",
+      "count": 28
+    },
+    {
+      "cluster_id": "module_ImageCutter3",
+      "count": 27
+    },
+    {
+      "cluster_id": "seed_00472b20_MenusAndOptions",
+      "count": 26
+    },
+    {
+      "cluster_id": "seed_004c48f0_StorySystem",
+      "count": 25
+    },
+    {
+      "cluster_id": "module_GameRuntimeWrappers",
+      "count": 24
+    },
+    {
+      "cluster_id": "seed_004e0bce_MSVCCRT",
+      "count": 23
+    },
+    {
+      "cluster_id": "module_FilePacAndVFS",
+      "count": 22
+    },
+    {
+      "cluster_id": "seed_0043ecb0_Replay",
+      "count": 19
+    },
+    {
+      "cluster_id": "seed_00401110_StartupAndRuntime",
+      "count": 15
+    },
+    {
+      "cluster_id": "module_StartupAndRuntime",
+      "count": 14
+    },
+    {
+      "cluster_id": "seed_00415450_GraphicsDirect3D",
+      "count": 14
+    },
+    {
+      "cluster_id": "seed_0048eff0_Network",
+      "count": 13
+    },
+    {
+      "cluster_id": "seed_004d6bb0_Network",
+      "count": 12
+    },
+    {
+      "cluster_id": "seed_004020e0_ImageCutter3",
+      "count": 11
+    },
+    {
+      "cluster_id": "seed_00413e70_DataAndVFS",
+      "count": 11
+    },
+    {
+      "cluster_id": "seed_0047e530_Training",
+      "count": 11
+    },
+    {
+      "cluster_id": "module_CharacterSelect",
+      "count": 10
+    },
+    {
+      "cluster_id": "seed_0046f530_FightSimulation",
+      "count": 10
+    },
+    {
+      "cluster_id": "seed_00476ce0_FightSimulation",
+      "count": 10
+    },
+    {
+      "cluster_id": "seed_004ddf40_Audio",
+      "count": 10
+    },
+    {
+      "cluster_id": "seed_004e42d0_MSVCCRT",
+      "count": 10
+    },
+    {
+      "cluster_id": "module_GraphicsResources",
+      "count": 9
+    },
+    {
+      "cluster_id": "seed_0042a350_MainMenuAndTitle",
+      "count": 9
+    },
+    {
+      "cluster_id": "seed_0042ffa0_OptionsAndKeyConfig",
+      "count": 9
+    },
+    {
+      "cluster_id": "seed_004a4fe0_GraphicsDirect3D",
+      "count": 9
+    },
+    {
+      "cluster_id": "seed_004e1900_MSVCCRT",
+      "count": 9
+    },
+    {
+      "cluster_id": "seed_00418e40_StorySystem",
+      "count": 8
+    },
+    {
+      "cluster_id": "seed_004c8170_StartupAndRuntime",
+      "count": 8
+    },
+    {
+      "cluster_id": "seed_004dc050_FilePacAndVFS",
+      "count": 8
+    },
+    {
+      "cluster_id": "seed_004620b0_FightSimulation",
+      "count": 7
+    }
+  ]
+}

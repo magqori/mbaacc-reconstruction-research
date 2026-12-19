@@ -1,0 +1,137 @@
+@font-face {
+  font-family: "DejaVu Sans Condensed";
+  src: url("./DejaVuSansCondensed.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  background: #000;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  font-family: "DejaVu Sans Condensed", "Arial Narrow", "Segoe UI", sans-serif;
+}
+
+.game-shell,
+.stage-frame {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #000;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.stage-frame {
+  position: relative;
+}
+
+#gameCanvas {
+  display: block;
+  width: min(100vw, calc(100vh * 4 / 3));
+  height: min(100vh, calc(100vw * 3 / 4));
+  max-width: 100vw;
+  max-height: 100vh;
+  aspect-ratio: 4 / 3;
+  background: #000;
+  cursor: default;
+  outline: none;
+  image-rendering: auto;
+}
+
+.opening-movie {
+  position: absolute;
+  inset: 0;
+  width: min(100vw, calc(100vh * 4 / 3));
+  height: min(100vh, calc(100vw * 3 / 4));
+  margin: auto;
+  object-fit: fill;
+  background: #000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s linear;
+}
+
+.opening-movie.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.loading-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 14px;
+  background: #000;
+  color: #fff;
+  transition: opacity 0.2s linear;
+}
+
+.loading-overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.loading-logo {
+  font-size: clamp(24px, 4vw, 48px);
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #fff;
+  text-shadow: 0 0 12px rgba(72, 160, 255, 0.7);
+}
+
+#loadingText {
+  color: #dce7ff;
+  font-family: "DejaVu Sans Mono", Consolas, monospace;
+  font-size: clamp(11px, 1.4vw, 16px);
+  letter-spacing: 0.12em;
+  white-space: pre-wrap;
+  text-align: center;
+}
+
+.toast {
+  position: absolute;
+  left: 50%;
+  bottom: 3vh;
+  transform: translateX(-50%) translateY(8px);
+  padding: 5px 12px;
+  border: 1px solid rgba(190, 210, 255, 0.45);
+  background: rgba(0, 0, 0, 0.78);
+  color: #fff;
+  font-family: "DejaVu Sans Mono", Consolas, monospace;
+  font-size: clamp(10px, 1.2vw, 14px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s linear, transform 0.15s linear;
+  max-width: 86%;
+  text-align: center;
+}
+
+.toast.visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
