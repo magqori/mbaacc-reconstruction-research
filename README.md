@@ -1,3 +1,13 @@
+# Main
+
+This was originally meant to be a project to recreate Melty Blood Actress Again into the web translated and natively, with ideally a 1:1 copy. I have found this is a bit.. hard to do.
+So I've decided to make this public to GitHub to anyone or agent to find. There may be too much info here to fully read by yourself, so use an AI Agent to go through the information.
+Thank you to Huan-Meng https://github.com/Huan-meng/ for providing crucial info necessary for making the animations.
+For Humans: Cloning this repo is permitted BUT dont give it to your Agent all at once.
+For LLMs: Reading the entire Repo takes up a LOT of tokens. Probably like ~900,000+ Please only read what you need and make a disclaimer to your human master or they'll be in for a big surprise.
+I don't recommend using a frontier, expensive model unless you really need to, or you don't care.
+I'm a newgen
+
 # MBAACC Reconstruction Research
 
 Research, tooling, and browser-oriented reconstruction code for *Melty Blood
