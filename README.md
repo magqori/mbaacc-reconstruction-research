@@ -80,8 +80,9 @@ synthetic tests are in `reconstruction/src/` and `reconstruction/tests/`.
 ## License
 
 Original code and documentation in this repository are licensed under the
-PolyForm Noncommercial License 1.0.0. Commercial use and resale are not
-permitted. See [`LICENSE`](LICENSE). No third-party game assets are included.
+GNU General Public License v3.0. Derivative distributions must remain under
+GPL-3.0 with source available. See [`LICENSE`](LICENSE). No third-party game
+assets are included.
 
 ## Provenance
 
