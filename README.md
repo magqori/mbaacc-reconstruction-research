@@ -41,6 +41,8 @@ their own legally obtained files and follow applicable law and platform terms.
   — recovered gameplay/runtime findings and mode coverage
 - [`reconstruction/catalog/README.md`](reconstruction/catalog/README.md) —
   metadata-only function atlas, call graph, UI-marker, and position indexes
+- [`RESEARCH_TUTORIAL.md`](RESEARCH_TUTORIAL.md) — how to recreate the excluded
+  local-only artifacts from your own legally obtained files
 - [`reconstruction/REBUILD_PLAN.md`](reconstruction/REBUILD_PLAN.md) — phased
   roadmap and remaining work
 

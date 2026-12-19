@@ -4,8 +4,8 @@
 Usage:
     python -X utf8 tools/zword_http.py <tool-name> '<json-arguments>'
 
-The bearer token is read from work/zword-http-token.txt. Override the endpoint
-with ZWORD_MCP_URL if needed.
+The bearer token is read from ZWORD_MCP_TOKEN or, for local-only use, from
+work/zword-http-token.txt. Override the endpoint with ZWORD_MCP_URL if needed.
 """
 
 from __future__ import annotations
@@ -39,7 +39,16 @@ def decode_response(content_type: str, body: bytes) -> dict:
 
 
 def call_tool(tool: str, arguments: dict) -> dict:
-    token = TOKEN_PATH.read_text(encoding="utf-8").strip()
+    token = os.environ.get("ZWORD_MCP_TOKEN", "").strip()
+    if not token:
+        if not TOKEN_PATH.exists():
+            raise SystemExit(
+                "Set ZWORD_MCP_TOKEN or create the ignored local file "
+                f"{TOKEN_PATH}"
+            )
+        token = TOKEN_PATH.read_text(encoding="utf-8").strip()
+    if not token:
+        raise SystemExit("The zword MCP bearer token is empty")
     url = os.environ.get("ZWORD_MCP_URL", DEFAULT_URL)
     request_body = json.dumps(
         {
