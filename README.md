@@ -79,6 +79,10 @@ synthetic tests are in `reconstruction/src/` and `reconstruction/tests/`.
 
 ## License
 
-Original code and documentation in this repository are released under the
-Unlicense public-domain dedication. See [`LICENSE`](LICENSE). No third-party
-game assets are included.
+Original code and documentation in this repository are licensed under the
+PolyForm Noncommercial License 1.0.0. Commercial use and resale are not
+permitted. See [`LICENSE`](LICENSE). No third-party game assets are included.
+
+## Provenance
+
+Deepseek V4.1 Flash 1214 was used to help create this repository.
