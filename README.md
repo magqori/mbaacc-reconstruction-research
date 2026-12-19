@@ -1,16 +1,15 @@
 # MBAACC Reconstruction Research
 
 Research, tooling, and browser-oriented reconstruction code for *Melty Blood
-Actress Again Current Code* formats and runtime behavior. This repository is a
-public handoff snapshot of the technical knowledge gathered during the project:
-archive and image decoders, HA6/PAT script parsing, a deterministic fight
-simulation core, game-shell code, format notes, test harnesses, and
+Actress Again Current Code* formats and runtime behavior. This repository
+contains archive and image decoders, HA6/PAT script parsing, a deterministic
+fight simulation core, game-shell code, format notes, test harnesses, and
 metadata-only reverse-engineering indexes.
 
-## Public Snapshot Scope
+## Repository Scope
 
 This repository intentionally contains **no retail game payloads**. The
-following were left out of the public tree:
+following are not committed:
 
 - `.p` archives, retail executables/DLLs, patches, and extracted game data
 - extracted images, audio, scripts, story text, win-quote transcripts, and
@@ -20,12 +19,10 @@ following were left out of the public tree:
   commercial game
 - local work directories, logs, and all credentials/account identifiers
 
-The game and its assets remain the property of their respective rights holders.
-This repository is for research, interoperability, preservation, and tooling;
-it is not a distribution package for the game. Anyone extending it should use
-their own legally obtained files and follow applicable law and platform terms.
+This is a research, interoperability, and tooling package rather than a game
+distribution. Full-corpus verification expects locally supplied game files.
 
-## Start Here
+## Repository Map
 
 - [`reconstruction/README.md`](reconstruction/README.md) — package inventory,
   commands, module map, and limits
@@ -41,15 +38,15 @@ their own legally obtained files and follow applicable law and platform terms.
   — recovered gameplay/runtime findings and mode coverage
 - [`reconstruction/catalog/README.md`](reconstruction/catalog/README.md) —
   metadata-only function atlas, call graph, UI-marker, and position indexes
-- [`RESEARCH_TUTORIAL.md`](RESEARCH_TUTORIAL.md) — how to recreate the excluded
-  local-only artifacts from your own legally obtained files
+- [`RESEARCH_TUTORIAL.md`](RESEARCH_TUTORIAL.md) — reconstruction workflow for
+  the excluded local-only artifacts
 - [`reconstruction/REBUILD_PLAN.md`](reconstruction/REBUILD_PLAN.md) — phased
   roadmap and remaining work
 
-## Local Use
+## Local Data and Commands
 
-The code expects a legally obtained copy of the game at the repository root when
-full-corpus tools and tests are run. Raw data is regenerated locally with:
+Full-corpus tools expect local game files at the repository root when they are
+run. Raw data is regenerated locally with:
 
 ```powershell
 python -X utf8 tools\extract_filepac.py
@@ -80,8 +77,8 @@ synthetic tests are in `reconstruction/src/` and `reconstruction/tests/`.
 - Run live Chromium/ChromeOS offline, Canvas, and Web Audio smoke tests.
 - Keep runtime code and any user-supplied game bundles strictly separable.
 
-## License and Attribution
+## License
 
-No license has been selected for this handoff snapshot. Add one before
-redistributing the code if that is your intent. Game names, characters, and
-related assets belong to their respective rights holders.
+Original code and documentation in this repository are released under the
+Unlicense public-domain dedication. See [`LICENSE`](LICENSE). No third-party
+game assets are included.
